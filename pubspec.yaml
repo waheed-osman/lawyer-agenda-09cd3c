@@ -41,6 +41,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/factory/
     - assets/quran/quran.json
 
 # يمنع أي أداة بناء من رفع timezone لإصدار لا يقبله flutter_local_notifications 17.x
