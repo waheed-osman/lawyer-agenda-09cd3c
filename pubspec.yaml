@@ -1,7 +1,7 @@
 name: lawyer_agenda
-description: أجندة المحامي القانونية - Lawyer's Legal Agenda (offline-first)
+description: A comprehensive lawyer agenda and case management application.
 publish_to: 'none'
-version: 7.0.0+11
+version: 1.0.0+1
 
 environment:
   sdk: ">=3.5.0 <4.0.0"
@@ -12,46 +12,44 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any
-  sqflite: ^2.3.3
-  path: ^1.9.0
-  path_provider: ^2.1.4
   shared_preferences: ^2.3.2
-  table_calendar: ^3.1.2
-  flutter_local_notifications: ^17.2.3
-  timezone: ^0.11.2
-  local_auth: ^2.3.0
-  crypto: ^3.0.5
+  sqflite: ^2.3.3
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  provider: ^6.1.5
+  share_plus: ^10.0.2
   image_picker: ^1.1.2
   file_picker: 8.1.2
-  share_plus: ^10.0.2
-  printing: ^5.13.1
-  mobile_scanner: ^5.2.3
-  scrollable_positioned_list: ^0.3.8
   url_launcher: ^6.3.0
-  http: ^1.2.2
-  archive: ^3.6.1
+  printing: ^5.13.1
+  pdf: ^3.11.1
+  mobile_scanner: ^5.2.3
   cryptography: ^2.7.0
+  scrollable_positioned_list: ^0.3.8
+  http: ^1.2.2
+  table_calendar: ^3.1.2
+  archive: ^3.6.1
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.11.2
+  crypto: ^3.0.5
+  local_auth: ^2.3.0
 
 dev_dependencies:
   flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
-  flutter_lints: ^4.0.0
+  flutter_lints: ^5.0.0
 
 flutter:
-  uses-material-design: true
   assets:
     - assets/factory/
-    - assets/quran/quran.json
-
-# يمنع أي أداة بناء من رفع timezone لإصدار لا يقبله flutter_local_notifications 17.x
-dependency_overrides:
-  timezone: 0.9.4
+  uses-material-design: true
+  generate: true
 
 flutter_launcher_icons:
   android: true
   ios: false
   image_path: "assets/icon/app_icon.png"
-  adaptive_icon_background: "#1A237E"
+  adaptive_icon_background: "#182532"
   adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
   min_sdk_android: 21
